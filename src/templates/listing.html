@@ -1,6 +1,6 @@
 <html>
 <head>
-    <title>Index of <||= urlPath ||></title>
+    <title>Index of <| urlPath |></title>
     <style>
         body { 
             font-family: monospace; 
@@ -21,14 +21,14 @@
     </style>
 </head>
 <body>
-    <h2>Index of <||= urlPath ||></h2>
+    <h2>Index of <| urlPath |></h2>
     <ul>
-        <|| unless urlPath = "/" [ ||>
+        <| unless urlPath = "/" [ |>
             <li><a href="../">../</a></li>
-        <|| ] ||>
-        <|| loop entries 'entry [ ||>
-            <li><a href="<||= entry ||>"><||= entry ||></a></li>
-        <|| ] ||>
+        <| ] |>
+        <| loop entries 'entry [ |>
+            <li><a href="<| entry |>"><| entry |></a></li>
+        <| ] |>
     </ul>
 </body>
 </html>
