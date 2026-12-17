@@ -3,4 +3,4 @@ executable: {src/cli}
 depends: [
     [mimetypes >= 0.0.4]
 ]
-requires: [>= 0.10.0]
+requires: [> 0.11.0]
